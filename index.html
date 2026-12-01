@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HASEL Hand | Project Page</title>
+    <meta name="description" content="Project page for A Sensorless, Inherently Compliant Anthropomorphic Musculoskeletal Hand Driven by Electrohydraulic Actuators, IEEE/RSJ IROS 2026.">
+    <meta property="og:title" content="A Sensorless, Inherently Compliant Anthropomorphic Musculoskeletal Hand Driven by Electrohydraulic Actuators">
+    <meta property="og:description" content="A tendon-driven robotic hand powered entirely by remote Peano-HASEL muscles, with contact sensing from the actuator current alone. IROS 2026.">
+    <meta property="og:image" content="assets/videos/teaser.jpg">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="preload" as="image" href="assets/videos/teaser.jpg">
+    <link href="https://fonts.googleapis.com/css?family=Google+Sans:400,500,600|Noto+Sans:400,400i,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.4/css/academicons.min.css">
+    <link rel="stylesheet" href="styles.css?v=20261123b">
+  </head>
+  <body>
+    <header class="hero section reveal" id="top">
+      <div class="hero-logos" aria-label="Affiliation logos">
+        <a href="https://srl.ethz.ch/" target="_blank" rel="noreferrer">
+          <img src="assets/soft_robotics_lab_logo.png" alt="Soft Robotics Lab">
+        </a>
+        <a href="https://ethz.ch/" target="_blank" rel="noreferrer">
+          <img src="assets/eth_zurich_logo.png" alt="ETH Zurich">
+        </a>
+      </div>
+
+      <h1>A Sensorless, Inherently Compliant Anthropomorphic Musculoskeletal Hand Driven by Electrohydraulic Actuators</h1>
+
+      <p class="authors">
+        <span class="author">Misato Sonoda<sup>1,2</sup>,</span>
+        <span class="author">Ronan Hinchet<sup>1</sup>,</span>
+        <span class="author">Amirhossein Kazemipour<sup>1</sup>,</span>
+        <span class="author">Yasunori Toshimitsu<sup>1</sup>,</span>
+        <span class="author">Robert K. Katzschmann<sup>1</sup></span>
+      </p>
+
+      <p class="affiliations">
+        <span class="aff-line"><sup>1</sup>Soft Robotics Lab, ETH Zurich</span>
+        <span class="aff-line"><sup>2</sup>The University of Tokyo</span>
+      </p>
+
+      <p class="venue">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026</p>
+
+      <!-- TODO: add an IEEE Xplore button once the proceedings DOI is available. -->
+      <div class="actions" aria-label="Paper links">
+        <a class="btn" href="https://arxiv.org/pdf/2603.24357" target="_blank" rel="noreferrer"><i class="fa-solid fa-file-pdf"></i> Paper</a>
+        <a class="btn" href="https://arxiv.org/abs/2603.24357" target="_blank" rel="noreferrer"><i class="ai ai-arxiv"></i> arXiv</a>
+        <a class="btn" href="#summary-video"><i class="fa-brands fa-youtube"></i> Video</a>
+        <a class="btn" href="#citation"><i class="fa-solid fa-quote-right"></i> BibTeX</a>
+      </div>
+
+      <p class="lead">
+        A tendon-driven anthropomorphic hand powered entirely by soft Peano-HASEL muscles in the forearm. It is inherently compliant and detects contact from the actuator current alone, without force sensors or encoders.
+      </p>
+    </header>
+
+    <main>
+      <section class="section reveal" id="teaser" aria-label="Teaser video">
+        <div class="media-wrap teaser-wrap">
+          <video data-autoplay muted loop playsinline preload="metadata" poster="assets/videos/teaser.jpg" aria-label="The HASEL hand mounted on a robot arm, moving its fingers independently">
+            <source src="assets/videos/teaser.mp4" type="video/mp4">
+          </video>
+        </div>
+      </section>
+
+      <section class="section band reveal" id="abstract">
+        <h2>Abstract</h2>
+        <p class="abstract">
+          Robotic manipulation in unstructured environments requires end-effectors that combine kinematic dexterity with physical compliance. While traditional rigid hands rely on complex external sensors for safe interaction, electrohydraulic actuators offer a promising alternative by combining muscle-like compliance with self-sensing capability. This paper presents the design, control, and evaluation of a musculoskeletal robotic hand architecture powered entirely by remote Peano-HASEL actuators, optimized for safe manipulation. By relocating the actuators to the forearm, we isolate the grasping interface from electrical hazards while maintaining a slim, human-like profile. To address the inherently limited linear contraction of these soft actuators, we integrate a 1:2 pulley routing mechanism that mechanically amplifies tendon displacement. The resulting system prioritizes compliant interaction over high payload capacity, leveraging the intrinsic force-limiting characteristics of the actuators to provide inherent safety. This physical safety is augmented by the self-sensing nature of the HASEL actuators: by monitoring the operating current alone, we achieve real-time grasp detection and closed-loop contact-aware control without external force transducers or encoders. Experimental results demonstrate the system's dexterity and safety through the execution of grasp types from standard taxonomies and the non-destructive grasping of highly fragile objects such as a paper balloon. These findings represent a step toward simplified, inherently compliant soft robotic manipulation.
+        </p>
+      </section>
+
+      <section class="section reveal" id="highlights">
+        <h2>Highlights</h2>
+        <div class="cards three">
+          <article class="card highlight-card">
+            <div class="media-wrap">
+              <video data-autoplay muted loop playsinline preload="none" poster="assets/videos/compliance.jpg" aria-label="The forearm actuator packs deform when pushed by a hand">
+                <source src="assets/videos/compliance.mp4" type="video/mp4">
+              </video>
+            </div>
+            <!-- <span class="tag">Safe</span> -->
+            <h3 class="card-title">Muscles in the forearm</h3>
+            <p>All high-voltage actuators sit in the forearm, away from the grasping surface. The hand stays slim and human-sized, and the soft actuator packs deform freely if pushed or twisted.</p>
+          </article>
+          <article class="card highlight-card">
+            <div class="media-wrap">
+              <video data-autoplay muted loop playsinline preload="none" poster="assets/videos/backdrive.jpg" aria-label="A tennis ball hits the actively flexed fingers, which bend back and recover">
+                <source src="assets/videos/backdrive.mp4" type="video/mp4">
+              </video>
+            </div>
+            <!-- <span class="tag">Compliant</span> -->
+            <h3 class="card-title">Absorbs impacts</h3>
+            <p>The fingers are highly backdrivable: even while actuated, they bend back when hit by a tennis ball and then return to their posture. This compliance comes from the tendon transmission and the soft actuators themselves.</p>
+          </article>
+          <article class="card highlight-card">
+            <div class="media-wrap">
+              <video data-autoplay muted loop playsinline preload="none" poster="assets/videos/balloon.jpg" aria-label="The hand grasps a fragile paper balloon without crushing it">
+                <source src="assets/videos/balloon.mp4" type="video/mp4">
+              </video>
+            </div>
+            <!-- <span class="tag">Sensorless</span> -->
+            <h3 class="card-title">Contact sensing from current</h3>
+            <p>The operating current of a HASEL actuator drops below its free-motion baseline the instant a finger touches an object. By holding the voltage at that moment, the hand can grasp an ultra-fragile paper balloon without crushing it.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section band reveal" id="overview">
+        <h2>System Overview</h2>
+        <div class="two-col">
+          <div>
+            <p class="body">
+              HASEL actuators are soft, fast and self-sensing, but they contract by only around 10&nbsp;mm and run at kilovolt levels. Placing them directly in the fingers limits both dexterity and safety. We instead build a musculoskeletal hand in which stacks of Peano-HASEL muscles in the forearm pull on tendons, like the forearm muscles of a human hand.
+            </p>
+            <ul class="bullets">
+              <li><b>Remote actuation:</b> the actuators are in the forearm, so the grasping surface carries no high voltage.</li>
+              <li><b>1:2 pulley amplification:</b> 6&ndash;8.5&nbsp;mm of actuator stroke becomes the 12&ndash;17&nbsp;mm tendon excursion the joints need.</li>
+              <li><b>Rolling-contact joints:</b> four fingers with coupled PIP/DIP flexion and a 2-DOF thumb, with passive elastic extension and a silicone skin.</li>
+              <li><b>Current-based self-sensing:</b> contact is detected without force sensors, encoders or capacitance estimation.</li>
+            </ul>
+          </div>
+          <figure class="figure paper-figure">
+            <div class="media figure-media">
+              <img src="assets/figures/fig1_overview.jpg" alt="The HASEL hand system: forearm actuator stacks drive the fingers through tendons and pulleys; the hand grasps a cube" loading="lazy">
+            </div>
+            <figcaption><b>Fig. 1.</b> Soft HASEL muscles in the forearm drive the fingers through tendons and pulleys. All fingers can be controlled independently.</figcaption>
+          </figure>
+        </div>
+        <div class="video-grid two">
+          <div class="video-card">
+            <div class="media-wrap">
+              <video data-autoplay muted loop playsinline preload="none" poster="assets/videos/pulley.jpg" aria-label="An actuator stack contracts and pulls the tendon via the pulley, flexing a finger">
+                <source src="assets/videos/pulley.mp4" type="video/mp4">
+              </video>
+            </div>
+            <h3>Actuator contraction drives finger flexion</h3>
+            <p>The highlighted stack contracts and its pulley doubles the tendon travel.</p>
+          </div>
+          <div class="video-card">
+            <div class="media-wrap">
+              <video data-autoplay muted loop playsinline preload="none" poster="assets/videos/wiggle.jpg" aria-label="All fingers wiggle independently">
+                <source src="assets/videos/wiggle.mp4" type="video/mp4">
+              </video>
+            </div>
+            <h3>Independent finger control</h3>
+            <p>Each finger is driven by its own actuator stacks.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="self-sensing">
+        <h2>Sensing Contact from the Operating Current</h2>
+        <div class="two-col flip">
+          <div>
+            <p class="body">
+              Each HASEL actuator is a variable capacitor. Under a linear voltage ramp <i>v</i>(<i>t</i>) = &alpha;<i>t</i>, its operating current is
+            </p>
+            <div class="equation">
+              i(t) = &alpha;&thinsp;C(t) + &alpha;t&thinsp;&middot;&thinsp;dC(t)/dt
+              <span class="note">During free motion the electrodes keep zipping, so dC/dt &gt; 0 and the current follows a repeatable baseline.</span>
+            </div>
+            <p class="body">
+              When a finger touches an object, the pouch can no longer deform, so dC/dt drops to zero and the second term vanishes. The current falls below the free-motion baseline at the moment of contact, before any significant grasping force builds up. A single low-pass-filtered current signal is then enough for:
+            </p>
+            <ul class="bullets">
+              <li><b>Grasp detection:</b> the current is compared against a threshold during each grasp attempt.</li>
+              <li><b>Contact-aware control:</b> when the current deviates from the baseline, the voltage ramp stops and holds, which caps the grasping force.</li>
+            </ul>
+          </div>
+          <figure class="figure paper-figure">
+            <div class="media figure-media">
+              <img src="assets/figures/fig4_self_sensing.png" alt="Block diagram of the current-sensing feedback control for grasp detection and contact-aware grasp control" loading="lazy">
+            </div>
+            <figcaption><b>Fig. 4.</b> Current-sensing feedback for grasp detection and contact-aware grasp control.</figcaption>
+          </figure>
+        </div>
+
+        <div class="video-card wide-figure" style="margin-top: 1rem;">
+          <div class="media-wrap contain">
+            <video data-autoplay muted loop playsinline preload="none" poster="assets/videos/contact_aware.jpg" aria-label="Live current plot during a paper-balloon grasp, first with contact-aware control, then without">
+              <source src="assets/videos/contact_aware.mp4" type="video/mp4">
+            </video>
+          </div>
+          <span class="compare-label good">With contact-aware control</span>
+          <span class="compare-label bad">Without control</span>
+          <p style="margin-top: 0.45rem;">Live operating current (solid) against the free-motion baseline (dashed). With control, the voltage is held as soon as the current deviates at contact and the paper balloon stays intact. Without control, the ramp continues and the balloon is crushed.</p>
+        </div>
+      </section>
+
+      <section class="section band reveal" id="grasping">
+        <h2>Versatile Grasping</h2>
+        <p class="section-intro">Pinch, tripod and power grasps from standard taxonomies, each reached with a 1&nbsp;s voltage ramp and then held at 5.5&nbsp;kV.</p>
+        <div class="video-grid four">
+          <div class="video-card">
+            <div class="media-wrap">
+              <video data-autoplay muted loop playsinline preload="none" poster="assets/videos/pinch.jpg" aria-label="Pinch grasp">
+                <source src="assets/videos/pinch.mp4" type="video/mp4">
+              </video>
+            </div>
+            <h3>Pinch</h3>
+            <p>Thumb and index finger: an 18&nbsp;g mushroom and a 49&nbsp;g cube.</p>
+          </div>
+          <div class="video-card">
+            <div class="media-wrap">
+              <video data-autoplay muted loop playsinline preload="none" poster="assets/videos/tripod.jpg" aria-label="Tripod grasp of a stuffed toy">
+                <source src="assets/videos/tripod.mp4" type="video/mp4">
+              </video>
+            </div>
+            <h3>Tripod</h3>
+            <p>Thumb, index and middle: a 107&nbsp;g soft stuffed toy.</p>
+          </div>
+          <div class="video-card">
+            <div class="media-wrap">
+              <video data-autoplay muted loop playsinline preload="none" poster="assets/videos/powergrasp.jpg" aria-label="Power grasp of a PET bottle">
+                <source src="assets/videos/powergrasp.mp4" type="video/mp4">
+              </video>
+            </div>
+            <h3>Power</h3>
+            <p>All fingers wrap around a 26&nbsp;g empty PET bottle.</p>
+          </div>
+          <div class="video-card">
+            <div class="media-wrap">
+              <video data-autoplay muted loop playsinline preload="none" poster="assets/videos/balloon.jpg" aria-label="Contact-aware grasp of a paper balloon">
+                <source src="assets/videos/balloon.mp4" type="video/mp4">
+              </video>
+            </div>
+            <h3>Fragile</h3>
+            <p>An ultra-light paper balloon, held with contact-aware control.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="summary-video" aria-label="Project video">
+        <h2>Video Presentation</h2>
+        <!-- TODO: swap for a YouTube embed once the video is uploaded, e.g.
+             <iframe src="https://www.youtube-nocookie.com/embed/VIDEO_ID" ...></iframe> -->
+        <div class="media-wrap summary-video-wrap">
+          <video controls preload="none" playsinline poster="assets/videos/summary_video.jpg">
+            <source src="assets/videos/summary_video.mp4" type="video/mp4">
+          </video>
+        </div>
+      </section>
+
+      <section class="section band reveal" id="citation">
+        <h2>BibTeX</h2>
+        <!-- TODO: update pages / DOI once the proceedings are published. -->
+        <pre><code id="bibtex">@inproceedings{sonoda2026haselhand,
+  title     = {A Sensorless, Inherently Compliant Anthropomorphic Musculoskeletal Hand Driven by Electrohydraulic Actuators},
+  author    = {Sonoda, Misato and Hinchet, Ronan and Kazemipour, Amirhossein and Toshimitsu, Yasunori and Katzschmann, Robert K.},
+  booktitle = {2026 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
+  year      = {2026},
+  eprint    = {2603.24357},
+  archivePrefix = {arXiv}
+}</code></pre>
+        <button class="btn" id="copyBibtex" type="button"><i class="fa-regular fa-copy"></i> <span>Copy BibTeX</span></button>
+      </section>
+    </main>
+
+    <footer class="footer section">
+      <p class="subtle">This work was supported by the SNSF Project Grant #200021 215489.</p>
+      <p class="subtle"><a href="https://srl-ethz.github.io/">Soft Robotics Lab project pages</a> &middot; <a href="https://srl.ethz.ch/" target="_blank" rel="noreferrer">srl.ethz.ch</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
